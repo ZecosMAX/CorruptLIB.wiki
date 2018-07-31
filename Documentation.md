@@ -1,0 +1,1 @@
+Here i'll put some documentation to methods of the library
