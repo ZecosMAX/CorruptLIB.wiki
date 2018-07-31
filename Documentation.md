@@ -15,6 +15,7 @@ in what IDATs byte is changed: all
 _parameters:_  
 first: count of changed bytes, if zero, then using default  
 second: count of chunks to change (from first), if zero, then using default
+third: a Boolean, if true (int is not 0) you'll only hit one particular chunk
 
 
  
