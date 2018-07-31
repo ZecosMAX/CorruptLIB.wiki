@@ -1,8 +1,8 @@
 # A PNG Corrupt types documentation
-**Here i describe usage of **`Corruptor.Corrupt()`** method.
-This method has 2 parameters:  
-**`PNGCorruptType corruptType`** - type, this specifies the way of corrupt.   
-**`params int[] additional`** - this is an array of parameters to corrupt.**   
+**Here i describe usage of** `Corruptor.Corrupt()` **method.
+This method has 2 parameters:**   
+`PNGCorruptType corruptType` **- type, this specifies the way of corrupt.**    
+`params int[] additional` **- this is an array of parameters to corrupt.**   
 _Consider that if parameters is not specified, library will use defaults._  
 _And if you want to specify them, you have to specify all_
 ## **Single Change**
